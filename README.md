@@ -1,6 +1,6 @@
-# 🚀 Pocket Execution API
+# 🚀 Pocket-Option-Api-Engine
 
-**Pocket Execution API** is a lightweight, high-performance Node.js library for programmatic trading on Pocket Option. It bridges the gap between your custom strategies and platform execution by hooking directly into the WebSocket layer.
+**Pocket-Option-Api-Engine** is a lightweight, high-performance Node.js library for programmatic trading on Pocket Option. It bridges the gap between your custom strategies and platform execution by hooking directly into the WebSocket layer.
 
 Unlike traditional bots, this is a **pure execution engine**. It doesn't make decisions; it simply provides a robust `placeTrade()` API that you can call from your own scripts, AI models, or web backends.
 
